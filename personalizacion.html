@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KromaLOOK - Personalizacion</title>
+</head>
+<body>
+        <nav class="navbar">
+        <div class="navleft">
+            <a href="index.html" class="navlogolink"> 
+                <img src="css/imagenes/kromalooklogo.png" alt="KromaLook logo" class="navlogo">
+            </a>
+        </div>
+        <div class="navright">
+            <a href="personalizacion.html" class="navlink">
+                <h1 class="personalizacion">Arma tu pedido</h1>
+            </a>
+            <a href="productos.html" class="navlink">
+                <h1 class="productoslink">Ver Productos</h1>
+            </a>
+            <a href="https://www.instagram.com/subli_mattez/" target="_blank" class="navlink">
+                <i class="fab fa-instagram"></i>
+            </a>
+        </div>
+    </nav>
+    <div class="bannercont2">
+        <div class="bannercolores2"></div>
+        <div class="herocont">
+            <div style="padding-top: 80px;"></div>
+    <h1 class="productos">Tu diseño, tu estilo</h1>
+        </div>
+    </div>
+    <section class="seccionformulario">
+        <div class="form-text">
+            <h2>Crea Tu Estilo Ahora</h2>
+            <p>Diseña tu indumentaria en vivo, descargala y envíanosla a nuestro contacto para cotizar.</p>
+        </div>
+        <div class="tool-container">
+            <div class="preview-panel" id="design-area">
+                <img src="css/imagenes/t-shirt black.png" alt="remera base" id="tshirt-image" class="tshirt-image">
+                <div id="design-text-area">
+                    <p id="design-text"></p>
+                </div>
+            </div>
+            <div class="controls-panel">
+                <h3>1. Color de la Prenda</h3>
+                <div class="color-picker-grid">
+    
+    <input type="radio" id="color-negro" name="tshirt-color-select" value="#1C1C1C" data-nombre="Negro" checked>
+    <label for="color-negro" style="background-color: #1C1C1C;" class="color-option"></label>
+
+    <input type="radio" id="color-blanco" name="tshirt-color-select" value="#F8F8F8" data-nombre="Blanco">
+    <label for="color-blanco" style="background-color: #F8F8F8; border: 1px solid #ccc;" class="color-option"></label>
+    
+    <input type="radio" id="color-gris" name="tshirt-color-select" value="#A9A9A9" data-nombre="Gris Melange">
+    <label for="color-gris" style="background-color: #7a7a7a;" class="color-option"></label>
+    
+    <input type="radio" id="color-verde-normal" name="tshirt-color-select" value="#7FFF80" data-nombre="Verde Menta">
+    <label for="color-verde-normal" style="background-color: #7FFF80;" class="color-option"></label>
+
+    <input type="radio" id="color-rojo" name="tshirt-color-select" value="#C40D00" data-nombre="Rojo Vivo">
+    <label for="color-rojo" style="background-color: #C40D00;" class="color-option"></label>
+    
+    <input type="radio" id="color-azul-oscuro" name="tshirt-color-select" value="#0A2C49" data-nombre="Azul Marino">
+    <label for="color-azul-oscuro" style="background-color: #0A2C49;" class="color-option"></label>
+    
+    <input type="radio" id="color-azul-electrico" name="tshirt-color-select" value="#1A53E0" data-nombre="Azul Eléctrico">
+    <label for="color-azul-electrico" style="background-color: #1A53E0;" class="color-option"></label>
+    
+    <input type="radio" id="color-verde-militar" name="tshirt-color-select" value="#4B5320" data-nombre="Verde Militar">
+    <label for="color-verde-militar" style="background-color: #4B5320;" class="color-option"></label>
+
+    <input type="radio" id="color-rosado" name="tshirt-color-select" value="#FFB6C1" data-nombre="Rosado Pastel">
+    <label for="color-rosado" style="background-color: #FFB6C1;" class="color-option"></label>
+    
+    <input type="radio" id="color-naranja" name="tshirt-color-select" value="#E88846" data-nombre="Naranja Suave">
+    <label for="color-naranja" style="background-color: #E88846;" class="color-option"></label>
+    
+    <input type="radio" id="color-amarillo-muerto" name="tshirt-color-select" value="#D1B851" data-nombre="Amarillo Mostaza">
+    <label for="color-amarillo-muerto" style="background-color: #D1B851;" class="color-option"></label>
+    
+    <input type="radio" id="color-violeta" name="tshirt-color-select" value="#8A2BE2" data-nombre="Violeta Opaco">
+    <label for="color-violeta" style="background-color: #8A2BE2;" class="color-option"></label>
+
+</div>
+                <h3>2. Talle</h3>
+                    <label for="tshirt-size">Talle:</label>
+                    <select id="tshirt-size">
+                        <option value="XS">XS</option>
+                        <option value="S">S</option>
+                        <option value="M" selected>M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                        <option value="XXL">XXL</option>
+                        <option value="XXXL">XXXL</option>
+                    </select>  
+                <h3>3. Texto Personalizado</h3>
+                <label for="text-input">Escribe tu frase (Max 25):</label>
+                <input type="text" id="text-input" value="¡KromaLOOK!" maxlength="25" placeholder="Tu texto aquí">
+                <label for="font-style">Selecciona la fuente:</label>
+                <select id="font-style">
+                    <option value="Arial" selected>Arial</option>
+                    <option value="Verdana">Verdana</option>
+                    <option value="Tahoma">Tahoma</option>
+                    <option value="Georgia">Georgia</option>
+                    <option value="Courier New">Courier New</option>
+                    <option value="Brush Script MT">Brush Script MT</option>
+                    <option value="'Bebas Neue', sans-serif">Bebas Neue</option>
+                    <option value="'Caprasimo', cursive">Caprasimo</option>
+                    <option value="'Montserrat', sans-serif">Montserrat</option>
+                    <option value="'Pacifico', cursive">Pacifico</option>
+                </select>
+            <hr>
+            <button id="download-btn" class="main-btn">Descargar Diseño (PNG)</button>
+            <div class="enlaces-contacto">
+            <a id="whatsapp-link" href="#" target="_blank" class="whatsapp-btn">
+                <i class="fab fa-whatsapp"></i> 
+            </a>
+            <a href="https://www.instagram.com/subli_mattez/" target="_blank" class="instagram-btn">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="mailto:tuemail@ejemplo.com?subject=Cotización%20Diseño%20KromaLook" class="email-btn">
+                <i class="fas fa-envelope"></i> 
+            </a>
+            </div> 
+    </section>
+    <hr>
+    <p>No esperes más para llevar tu estilo al siguiente nivel. ¡Hacemos envíos a toda Argentina!</p>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

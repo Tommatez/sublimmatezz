@@ -1,0 +1,63 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: 0.1em;
+    background-color: #f5f5f5;
+}
+h1 {
+    color: #ebebeb; 
+    text-align: center; 
+}
+h3 {
+    font-size: 25px;
+    color: #333333; 
+    text-align: center; 
+}
+p {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    color: #666;
+    text-align: center; 
+    margin: 30px 30px;
+    margin-top: 50px;
+    margin-bottom: 80px;
+}
+
+.kromalooknombre {
+    font-family: 'Bebas Neue', sans-serif;
+    display: flex;
+    font-size: 200px; 
+  color: #333;  
+  justify-content: center;
+  margin-top: 50px;
+  text-shadow: 2px 2px 4px #1A53E0;
+}
+.kromalookcolor1 {
+    color: #f7CE0E;
+}
+.kromalookcolor2 {
+    color: #000000;
+}
+
+.productoslink, .personalizacion {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 20px;
+}
+.eslogan {
+    font-family: 'Montserrat', sans-serif;
+    color: #ebebeb; 
+    text-align: center; 
+    margin-top: 80px;
+    margin-bottom: 50px;
+}
+.productos {
+    font-family: 'Bebas Neue', sans-serif;
+    display: flex;
+    font-size: 180px; 
+  color: #06062b;  
+  justify-content: center;
+  margin-top: 50px;
+  text-shadow: 2px 2px 4px #1A53E0;
+} 

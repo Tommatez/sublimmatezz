@@ -1,0 +1,168 @@
+
+.tool-container {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 0 center;
+}
+.preview-panel {
+    position: relative;
+    width: 45%;
+    min-width: 300px;
+    max-width: 450px;
+    background-color: #000; 
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    min-height: 400px; 
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 400px;
+}
+.controls-panel {
+    text-align: center;
+    min-width: 300px;
+    max-width: 450px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #f9f9f9;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 400px;
+    text-align: left;
+}
+.preview-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    min-height: 400px;
+    min-width: 300px;
+    max-width: 450px;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 400px;
+    padding: 0;
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tshirt-image {
+    width: 90%;
+    max-width: 100%;
+    height: 100%;
+    max-height: auto;
+    display: block;
+    margin: 0;
+    object-fit: contain;
+    opacity: 1;
+    border-radius: 12px;
+    background: none;
+    box-shadow: none;
+    transition: background-color 0.3s;
+}
+.color-picker-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+.color-picker-grid input[type="radio"] {
+    display: none;
+}
+.color-option {
+    display: block;
+    width: 20px;
+    height: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.color-picker-grid input[type="radio"]:checked + .color-option {
+    box-shadow: 0 0 0 3px #1A53E0, 0 0 0 5px #f9f9f9;
+    transform: scale(1.1);
+}
+.controls-panel label,
+.controls-panel input[type="color"],
+.controls-panel input[type="text"],
+.controls-panel select {
+    display: block; // Cada uno en su propia línea //
+    margin: 5px 0 15px 0;
+    box-sizing: border-box; // Crucial para que el padding no desborde el 100% //
+    text-align: left;
+}
+.controls-panel input[type=text],
+.controls-panel select {
+    width: auto;
+    min-width: 150px;
+    padding: 8px 15px;
+    font-size: 1em;
+    border-radius: 12px;
+    display: inline-block;
+}
+.controls-panel input[type=color] {
+    width: 50px; 
+    height: 30px;
+    padding: 0;
+    margin-bottom: 20px;
+}
+.controls-panel label {
+    display: inline-block;
+    margin-right: 10px;
+}
+#design-text-area {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 70%;
+    text-align: center;
+    pointer-events: none;
+    z-index: 10;
+}
+#design-text {
+    color: white; 
+    font-size: 2.5em; 
+    font-weight: 900;
+    margin: 0;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.9);
+    word-wrap: break-word; 
+    text-transform: uppercase;
+    font-family: 'Bebas Neue', sans-serif;
+}
+.controls-panel h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.8em;
+    color: #1A53E0;
+    text-align: left;
+}
+.main-btn {
+    background-color: #1A53E0;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1em;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none; 
+    display: inline-block; 
+    text-align: center; 
+}
+.main-btn:hover {
+    background-color: #163ebd;
+    box-shadow: 0 4px 15px rgba(26, 83, 224, 0.4);
+}
+.enlaces-contacto {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}

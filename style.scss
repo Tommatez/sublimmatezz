@@ -1,0 +1,18 @@
+// 1. IMPORTS EXTERNOS (Fuentes, Iconos) //
+@import 'css/styleimports';
+
+// 2. BASE (Etiquetas, Textos Globales) //
+@import 'css/base';
+
+// 3. LAYOUT (Navegación, Contenedores) //
+@import 'css/layout';
+
+// 4. HERO (Banners) //
+@import 'css/hero';
+
+// 5. COMPONENTES / PÁGINAS ESPECÍFICAS //
+@import 'css/productos';
+@import 'css/personalizacion';
+
+// 6. RESPONSIVE (Debe ir al final para anular estilos) //
+@import 'css/mediaqueries';

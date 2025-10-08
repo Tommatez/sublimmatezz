@@ -1,0 +1,67 @@
+
+.bannercont {
+    position: relative;
+    width: 100%;
+    height: 470px; 
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; 
+    margin-top: 60px;
+    box-shadow: 0 2px 5px #081f5a;
+}
+.bannercolores {
+    background-image:
+     linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 1)),
+     url('./css/imagenes/bannercoloress.png');
+    background-size: cover, cover;
+    background-position: center, center;
+    background-repeat: no-repeat, no-repeat;
+    height: 470px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    overflow: hidden;
+}
+.bannercont2 {
+    position: relative;
+    width: 100%;
+    height: 250px; 
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; 
+    margin-top: 70px;
+    box-shadow: 0 2px 5px #081f5a;
+}
+.bannercolores2 {
+    background-image:
+    linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 1)), 
+    url('./css/imagenes/bannercoloress.png');
+    background-size: cover, cover;
+    background-position: center, center;
+    background-repeat: no-repeat, no-repeat;
+    height: 250px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    overflow: hidden;
+}
+.herocont {
+    position: relative; 
+    z-index: 2; 
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    padding: 20px;
+}
+.subtitle {
+    color: #333;
+    margin-top: 60px;
+    margin-bottom: 50px;
+}

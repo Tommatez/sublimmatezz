@@ -1,0 +1,68 @@
+
+.navbar {
+    background-color: #1a1a1a;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 10px 0;
+    box-shadow: 0 2px 5px #1A53E0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+}
+.navleft {
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+.navright {
+    display: flex;
+    align-items: center;
+    gap: 20px; 
+    padding-right: 20px;
+}
+.navlogo {
+    width: 50px; 
+    height: auto;
+    border-radius: 50%; 
+    transition: transform 0.3s ease; 
+}
+.navlogo:hover {
+    transform: scale(1.1); 
+}
+.navlink {
+    color: #ddd;
+    font-size: 24px;
+    transition: color 0.3s ease;
+    padding: 5px;
+}
+.navlink:hover {
+    color: #8383ff; 
+}
+
+.seccionformulario {
+    background-color: #fff;
+    padding: 30px;
+    max-width: 1200px;
+    margin: 80px auto 50px auto;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:40px;
+    text-align: center;
+}
+.seccionformulario h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    color: #1a1a1a;
+    font-size: 2.5em;
+    margin: 0;
+}
+.seccionformulario p {
+    font-family: 'montserrat', sans-serif;
+    margin: 10px 0 20px 0;
+    color: #666;
+}
